@@ -33,7 +33,7 @@ Then open http://localhost:8080. No build step, no dependencies.
 
 ```
 index.html   entry point
-app.css      design system (dark pine green, white glass)
+app.css      design system (white base, dark pine green glass)
 data.js      seed data and the fattening / dairy economics
 app.js       state, router, views and actions
 ```
